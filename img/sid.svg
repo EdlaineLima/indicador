@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-14 10 268 290" width="536" height="580"><style>.corpo{animation:flutua 4s ease-in-out infinite}.anel{transform-origin:120px 158px;animation:gira 40s linear infinite}.pisca{transform-box:fill-box;transform-origin:center;animation:pisca 5s infinite}.braco-d{transform-origin:168px 180px;animation:acena 4s ease-in-out infinite}@keyframes flutua{50%{transform:translateY(-6px)}}@keyframes gira{to{transform:rotate(360deg)}}@keyframes pisca{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}@keyframes acena{0%,100%{transform:rotate(-28deg)}50%{transform:rotate(-46deg)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style><defs>
+<linearGradient id="branco" x1=".2" y1="0" x2=".75" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".5" stop-color="#EBE4FA"/><stop offset="1" stop-color="#9F8BD0"/></linearGradient>
+<linearGradient id="roxo" x1=".1" y1="0" x2=".9" y2="1"><stop offset="0" stop-color="#B45CFF"/><stop offset=".45" stop-color="#7424D6"/><stop offset="1" stop-color="#34107A"/></linearGradient>
+<linearGradient id="escuro" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3B2C66"/><stop offset="1" stop-color="#0D0622"/></linearGradient>
+<linearGradient id="visor" x1=".2" y1="0" x2=".7" y2="1"><stop offset="0" stop-color="#241A45"/><stop offset=".5" stop-color="#090414"/><stop offset="1" stop-color="#04020A"/></linearGradient>
+<radialGradient id="halo"><stop offset=".55" stop-color="#D946FF" stop-opacity="0"/><stop offset=".8" stop-color="#D946FF" stop-opacity=".38"/><stop offset="1" stop-color="#D946FF" stop-opacity="0"/></radialGradient>
+<radialGradient id="luz"><stop offset="0" stop-color="#3DF0F5" stop-opacity=".5"/><stop offset="1" stop-color="#3DF0F5" stop-opacity="0"/></radialGradient>
+</defs>
+<g class="aro"><circle cx="120" cy="158" r="132" fill="url(#halo)"/>
+<circle cx="120" cy="158" r="104" fill="rgba(18,6,44,.5)" stroke="#D946FF" stroke-width="6"/><circle cx="120" cy="158" r="104" fill="none" stroke="#fff" stroke-width="1.8" opacity=".85"/>
+<circle class="anel" cx="120" cy="158" r="93" fill="none" stroke="#3DF0F5" stroke-width="1.6" stroke-dasharray="3 14" opacity=".8"/></g>
+<g class="corpo"><rect x="92" y="234" width="18" height="22" rx="7" fill="url(#escuro)"/>
+<path d="M88 250h26l5 24h-36z" fill="url(#branco)"/><path d="M81 286c0-11 8-17 20-17s20 6 20 17z" fill="url(#roxo)"/><rect x="81" y="283" width="40" height="6" rx="3" fill="url(#escuro)"/><rect x="130" y="234" width="18" height="22" rx="7" fill="url(#escuro)"/>
+<path d="M126 250h26l5 24h-36z" fill="url(#branco)"/><path d="M119 286c0-11 8-17 20-17s20 6 20 17z" fill="url(#roxo)"/><rect x="119" y="283" width="40" height="6" rx="3" fill="url(#escuro)"/>
+<g class="braco-e"><rect x="64" y="180" width="16" height="30" rx="8" fill="url(#escuro)"/>
+<rect x="59" y="197" width="26" height="27" rx="12" fill="url(#branco)"/><rect x="59" y="204" width="26" height="6" fill="url(#roxo)"/>
+<circle cx="72" cy="231" r="10.5" fill="url(#escuro)" stroke="#8E6BE0" stroke-width="2"/><circle cx="72" cy="180" r="12.5" fill="url(#roxo)"/></g>
+<path d="M84 182c0-11 10-18 24-18h24c14 0 24 7 24 18l-5 36c-2 14-12 22-31 22s-29-8-31-22z" fill="url(#branco)"/>
+<path d="M89 218h62c-2 14-12 22-31 22s-29-8-31-22z" fill="url(#roxo)"/><path d="M92 214h56" stroke="#0D0622" stroke-width="6"/><path d="M106 214h28" stroke="#3DF0F5" stroke-width="3" stroke-linecap="round"/>
+<rect x="101" y="177" width="38" height="27" rx="9" fill="#0A0418" stroke="#7424D6" stroke-width="2"/>
+<g fill="#3DF0F5" stroke="#3DF0F5" stroke-width="1.5"><path d="M110 184v14M120 181v14M130 184v13"/><rect x="107.500" y="188" width="5" height="6" rx="1"/><rect x="117.500" y="183" width="5" height="7" rx="1"/><rect x="127.500" y="187" width="5" height="6" rx="1"/></g>
+<g class="braco-d"><rect x="160" y="180" width="16" height="30" rx="8" fill="url(#escuro)"/>
+<rect x="155" y="197" width="26" height="27" rx="12" fill="url(#branco)"/><rect x="155" y="204" width="26" height="6" fill="url(#roxo)"/>
+<circle cx="168" cy="231" r="10.5" fill="url(#escuro)" stroke="#8E6BE0" stroke-width="2"/><circle cx="168" cy="180" r="12.5" fill="url(#roxo)"/></g>
+<rect x="104" y="152" width="32" height="15" rx="7" fill="url(#escuro)"/>
+<g class="cabeca"><g transform="translate(34 18) scale(1.075)">
+<rect x="2" y="44" width="24" height="46" rx="12" fill="url(#escuro)"/><rect x="134" y="44" width="24" height="46" rx="12" fill="url(#escuro)"/>
+<ellipse cx="9" cy="67" rx="6" ry="15" fill="url(#roxo)" stroke="#3DF0F5" stroke-width="2.4"/><ellipse cx="151" cy="67" rx="6" ry="15" fill="url(#roxo)" stroke="#3DF0F5" stroke-width="2.4"/>
+<rect x="16" y="6" width="128" height="118" rx="54" fill="url(#branco)"/>
+<path d="M62 7.5C67 6.4 73 6 80 6s13 .4 18 1.5l-5 17c-8-1.6-18-1.6-26 0z" fill="url(#roxo)"/>
+<path d="M29 46C34 28 46 19 58 16" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+<path d="M80 30c36 0 51 10 51 40s-17 40-51 40-51-10-51-40 15-40 51-40z" fill="url(#visor)" stroke="#5B3AA6" stroke-width="2.5"/>
+<path d="M36 64c2-18 14-27 44-27 14 0 25 2 33 7-26 2-52 8-77 20z" fill="#fff" opacity=".1"/>
+<ellipse cx="80" cy="70" rx="46" ry="32" fill="url(#luz)"/>
+<g class="rosto" fill="#3DF0F5" stroke="#3DF0F5" stroke-linecap="round" stroke-linejoin="round">
+<g class="f normal"><g class="pisca" stroke="none"><rect x="50" y="50" width="17" height="27" rx="8.5"/><rect x="93" y="50" width="17" height="27" rx="8.5"/></g><path d="M69 87c5 7 17 7 22 0" fill="none" stroke-width="5"/></g>
+</g></g></g></g></svg>

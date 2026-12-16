@@ -3,10 +3,10 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="site-versao" content="2026-12-11 v3">
+    <meta name="site-versao" content="2026-12-16 v4">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Olho de Deus e Olho PRO: dois indicadores que marcam a seta da compra ou da venda no gráfico da Safirion, com as aulas passo a passo. R$ 19,90.">
-    <title data-campo="titulo_pagina">Olho de Deus + Olho PRO · 2 indicadores e as aulas · Ed Trader</title>
+    <meta name="description" content="Olho de Deus e Olho PRO, os 2 indicadores para a Safirion, com as aulas e o robô SID PRO de bônus, que faz as entradas a partir do sinal. R$ 19,90.">
+    <title data-campo="titulo_pagina">Robô SID PRO + 2 indicadores e as aulas · Ed Trader</title>
 
     <!-- ================= CONFIGURAÇÃO DA PÁGINA =================
          Troque aqui os links: todos os botões de compra (data-checkout) usam "checkout"
@@ -778,6 +778,38 @@ button { font: inherit; }
 /* Ajuste desta página: a parte de cima do rodapé saiu (pedido da dona); fica só a linha do aviso de risco. */
 .rodape__base { margin-top: 0; padding-top: 0; border-top: 0; }
 .rodape__marca-dagua { display: none; }
+
+/* ==================== Robô SID PRO (bônus, 2026-12-16) ==================== */
+:root { --cor-sid: #A855F7; --cor-sid-olho: #3DF0F5; }
+.hero__sid { position: absolute; z-index: 2; left: 2%; bottom: 3.5rem; width: 38%; max-width: 15rem; height: auto; filter: drop-shadow(0 12px 32px rgba(0, 0, 0, 0.55)); }
+.sid__dupla { display: grid; gap: var(--esp-3); margin-bottom: var(--esp-7); }
+.sid__dupla .card { display: grid; gap: var(--esp-1); padding: var(--esp-5); }
+.sid__dupla strong { font-size: var(--fs-card); color: var(--cor-texto); }
+.sid__dupla-robo { background: color-mix(in srgb, var(--cor-sid) 16%, var(--cor-superficie)); }
+.sid__grade { display: grid; gap: var(--esp-7); align-items: center; }
+.sid__painel { display: grid; gap: var(--esp-3); justify-items: center; margin: 0; }
+.sid__painel img { width: 100%; max-width: 21rem; height: auto; filter: drop-shadow(0 0 48px color-mix(in srgb, var(--cor-sid) 45%, transparent)); }
+.sid__painel figcaption { font-size: var(--fs-pequeno); color: var(--cor-texto-suave); }
+.sid__lado { display: grid; gap: var(--esp-6); justify-items: start; }
+.sid__passos { display: grid; gap: var(--esp-5); margin: 0; padding: 0; list-style: none; counter-reset: passo; }
+.sid__passos li { counter-increment: passo; display: grid; grid-template-columns: 3rem 1fr; column-gap: var(--esp-3); align-items: start; }
+.sid__passos li::before { content: counter(passo); grid-row: span 2; font-family: var(--fonte-grifo); font-style: italic; font-size: var(--fs-numero); line-height: 0.9; color: var(--cor-sid-olho); }
+.sid__passos h3 { font-size: var(--fs-card); }
+.sid__passos p, .sid__controle p { line-height: 1.6; }
+.sid__controle { display: grid; gap: var(--esp-2); padding-top: var(--esp-5); border-top: 1px solid var(--cor-borda); }
+.sid__controle h3 { font-size: var(--fs-card); }
+.sid__controle strong { color: var(--cor-texto); }
+.sid__aparelho { font-size: var(--fs-pequeno); color: var(--cor-texto-suave); }
+.base__card--sid { grid-template-columns: 6rem 1fr; align-items: center; align-content: center; gap: var(--esp-4); background: color-mix(in srgb, var(--cor-sid) 18%, var(--cor-superficie)); }
+.base__card--sid img { width: 100%; height: auto; }
+.base__card--sid div { display: grid; gap: var(--esp-2); justify-items: start; }
+@media (min-width: 768px) {
+    .sid__dupla { grid-template-columns: 1fr 1fr; }
+    .sid__grade { grid-template-columns: minmax(0, 21rem) 1fr; }
+    .base__card--sid { grid-column: span 2; }
+}
+@media (min-width: 1024px) { .sid__grade { grid-template-columns: 0.85fr 1fr; column-gap: var(--esp-8); } }
+@media (min-width: 1200px) { .hero__sid { left: 47%; bottom: 5rem; width: 21%; max-width: 19rem; } }
 </style>
 <!-- Pixel da Meta 2349332092520390 (mesmo da Masterclass, decisão da dona em 2026-12-11, sem aviso de cookies): PageView ao abrir e InitiateCheckout no clique de botão para a Cakto (R$ 19.90). A compra (Purchase) é da Cakto, não daqui. -->
 <script>
@@ -837,7 +869,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
         <!-- ORIENTAÇÃO DE COPY · Palavra gigante de fundo ("premium"), em texto para a copy poder trocar, se quiser.
              Use o nome do plano ou do produto do usuário, de preferência uma palavra só. O tamanho se ajusta sozinho
              para ocupar a largura toda do painel (JS "Palavra de fundo da hero"). Preserve o data-campo. -->
-        <span class="hero__marca-dagua" aria-hidden="true" data-campo="hero_marca_dagua">indicador</span>
+        <span class="hero__marca-dagua" aria-hidden="true" data-campo="hero_marca_dagua">sid pro</span>
         <svg class="hero__forma" viewBox="0 0 1134 1216" fill="none" aria-hidden="true"><path opacity=".4" d="M881.3 245.3C1091.1-22.8 843.3-18.4 693.2 17.4 607.4 84 384.2 251.2 176.8 387-82.4 556.7 18.6 634.1 23.1 783.7c4.5 149.6 240.9 429.1 278.6 431.9 37.7 2.9 690.7-333.1 810.2-458.5 119.5-125.4-275.8-20.6-559.9 115.5-284.1 136-197.8-87.1-190.7-270.7 7.2-183.6 257.8-21.3 520-356.6z" fill="url(#forma-hero)"/><defs><linearGradient id="forma-hero" x1="1028.3" y1="308.1" x2="-35" y2="753.4" gradientUnits="userSpaceOnUse"><stop stop-color="#6682BE"/><stop offset="1" stop-color="#103687" stop-opacity=".88"/></linearGradient></defs></svg>
 
         <div class="container">
@@ -845,9 +877,10 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
                 <!-- ORIENTAÇÃO DE TROCA · Logo de exemplo (img/logo.svg, 341 × 42, claro para fundo escuro; também no card de preço).
                      Use o logo do usuário nas duas posições, sem regenerar uma marca existente. Preserve a proporção e o data-campo. -->
                 <img class="logo-imagem" src="img/logo-ed-trader.svg" width="341" height="42" alt="Ed Trader" data-campo="logo">
-                <h1 class="hero__titulo" data-campo="hero_titulo">Dois indicadores e as aulas para você <i class="grifo">parar de entrar no escuro</i></h1>
-                <p class="hero__texto" data-campo="hero_subtitulo">O Olho de Deus e a versão nova, o Olho PRO, marcam a seta da compra ou da venda no gráfico da Safirion. As aulas mostram, passo a passo, como instalar e como usar.</p>
-                <a class="botao botao--principal hero__botao" href="#" data-checkout data-campo="botao_texto_1">Quero os 2 indicadores por R$ 19,90</a>
+                <span class="tag"><span data-campo="hero_tag">Novidade · Robô SID PRO de bônus</span></span>
+                <h1 class="hero__titulo" data-campo="hero_titulo">Conheça o Sid, o robô que <i class="grifo">faz a entrada por você</i></h1>
+                <p class="hero__texto" data-campo="hero_subtitulo">O Olho PRO mostra o sinal no gráfico da Safirion. O SID PRO abre a operação, com o valor e os limites que você definiu. Ele roda no computador e vem de bônus com os 2 indicadores.</p>
+                <a class="botao botao--principal hero__botao" href="#" data-checkout data-campo="botao_texto_1">Quero os 2 indicadores + o Sid por R$ 19,90</a>
             </div>
         </div>
 
@@ -861,8 +894,47 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
             <source media="(min-width: 1200px)" srcset="img/hero-ed.webp" width="1920" height="820" data-campo="hero_imagem">
             <img src="img/hero-ed-celular.webp" width="1280" height="960" alt="Ed Trader no computador, com um gráfico de velas na tela" fetchpriority="high" data-campo="hero_imagem_celular">
         </picture>
+        <img class="hero__sid" src="img/sid.svg" width="536" height="580" alt="Sid, o robô branco e roxo do Olho PRO" data-campo="hero_sid">
 
         <div class="divisor" aria-hidden="true"><svg viewBox="0 0 372 44" fill="none"><path d="M25.8 43.1c36.3-2.9 59.8-11.9 80.4-20.9C131.4 11.4 152.2.5 187 .5c40.1 0 60.7 10.9 84.1 21.8 19.2 8.9 40.2 17.9 75.3 20.8z" fill="currentColor" stroke="url(#divisor-borda)"/><path class="divisor__seta" d="M174 15.7l12.1 12.2 12.1-12.2" stroke="var(--cor-principal-clara)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><defs><linearGradient id="divisor-borda" x1="186" y1="0" x2="186" y2="41.5" gradientUnits="userSpaceOnUse"><stop stop-color="#8CA7F4"/><stop offset="1" stop-color="#8CA7F4" stop-opacity="0"/></linearGradient></defs></svg></div>
+    </div>
+</section>
+
+<!-- ================= SEÇÃO DO SID · BÔNUS ================= -->
+<!-- Painel: foto do próprio robô (extensão Sid 0.12.0) em modo de demonstração, sem resultado em dinheiro. -->
+<section class="secao sid" id="sid">
+    <div class="container">
+        <header class="cabecalho-secao">
+            <div class="cabecalho-secao__titulo" data-entrada="esquerda">
+                <span class="tag"><span data-campo="sid_tag">Bônus · Robô SID PRO</span></span>
+                <h2 class="titulo" data-campo="sid_titulo">Menos trabalho manual, <i class="grifo">mais praticidade</i></h2>
+            </div>
+            <p class="texto" data-campo="sid_texto">O sinal aparece no gráfico e a automação executa, sem você precisar fazer tudo manualmente.</p>
+        </header>
+        <div class="sid__dupla" data-entrada-grupo>
+            <p class="card"><strong>Olho PRO</strong><span>Identifica e sinaliza as oportunidades.</span></p>
+            <p class="card sid__dupla-robo"><strong>SID PRO</strong><span>Automatiza a execução das entradas.</span></p>
+        </div>
+        <div class="sid__grade">
+            <figure class="sid__painel" data-entrada>
+                <img src="img/sid-painel.webp" width="628" height="1150" alt="Painel do SID PRO na conta demo, com os campos de entrada, stop win, stop loss, perdas seguidas e tempo" loading="lazy" data-campo="sid_painel">
+                <figcaption>O painel do Sid, na conta demo.</figcaption>
+            </figure>
+            <div class="sid__lado">
+                <ol class="sid__passos" data-entrada-grupo>
+                    <li><h3 data-campo="sid_passo_titulo_1">Você configura</h3><p data-campo="sid_passo_texto_1">Valor da entrada, stop win, stop loss e tempo.</p></li>
+                    <li><h3 data-campo="sid_passo_titulo_2">Você liga</h3><p data-campo="sid_passo_texto_2">Na demo, para treinar, ou na conta real.</p></li>
+                    <li><h3 data-campo="sid_passo_titulo_3">Ele opera</h3><p data-campo="sid_passo_texto_3">Apareceu o sinal do Olho PRO, o Sid faz a entrada.</p></li>
+                    <li><h3 data-campo="sid_passo_titulo_4">Ele para no limite</h3><p data-campo="sid_passo_texto_4">Bateu o stop win ou o stop loss, ele desliga e avisa.</p></li>
+                </ol>
+                <div class="sid__controle" data-entrada>
+                    <h3 data-campo="sid_controle_titulo">Você no controle</h3>
+                    <p data-campo="sid_controle_texto">O Sid segue os limites que você colocou. O placar mostra tudo, o win e o loss. <strong>Comece pela demo</strong> e veja como ele trabalha antes de usar dinheiro de verdade.</p>
+                    <p class="sid__aparelho" data-campo="sid_aparelho">O robô SID PRO funciona só no computador, no Google Chrome.</p>
+                </div>
+                <a class="botao botao--principal" href="#" data-checkout data-campo="botao_texto_sid">Quero o Sid de bônus</a>
+            </div>
+        </div>
     </div>
 </section>
 
@@ -872,7 +944,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
         <header class="cabecalho-secao">
             <div class="cabecalho-secao__titulo" data-entrada="esquerda">
                 <span class="tag"><span data-campo="possibilidades_tag">Os 2 indicadores</span></span>
-                <h2 class="titulo" data-campo="possibilidades_titulo">Você leva <i class="grifo">as duas versões</i></h2>
+                <h2 class="titulo" data-campo="possibilidades_titulo">O Sid opera. <i class="grifo">Os indicadores mostram o porquê.</i></h2>
             </div>
         </header>
 
@@ -911,10 +983,18 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 
         <div class="base__vitrine moldura" style="--raio-r: var(--raio-painel)">
             <div class="base__cards" data-entrada-grupo>
+                <article class="card base__card base__card--sid">
+                    <img src="img/sid.svg" width="536" height="580" alt="" loading="lazy">
+                    <div>
+                        <span class="tag"><span data-campo="base_item_rotulo_0">Bônus</span></span>
+                        <h3 data-campo="base_item_titulo_0">Robô SID PRO</h3>
+                        <p data-campo="base_item_texto_0">Faz as entradas a partir dos sinais do Olho PRO. Para computador.</p>
+                    </div>
+                </article>
                 <article class="card base__card">
                     <span class="icone-redondo"><svg class="icone" aria-hidden="true"><use href="#i-livro"/></svg></span>
                     <h3 data-campo="base_item_titulo_1">Os 2 indicadores</h3>
-                    <p data-campo="base_item_texto_1">O Olho de Deus e o Olho PRO, para usar na Safirion.</p>
+                    <p data-campo="base_item_texto_1">O Olho de Deus e o Olho PRO, para usar na Safirion. Para celular e computador.</p>
                 </article>
                 <article class="card base__card">
                     <span class="icone-redondo"><svg class="icone" aria-hidden="true"><use href="#i-ferramenta"/></svg></span>
@@ -992,7 +1072,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
                     <h3 class="diferencial__titulo" data-campo="diferenciais_item_titulo_3">As bandas</h3>
                     <p class="diferencial__texto" data-campo="diferenciais_item_texto_3">A média e as bandas de Bollinger ajudam a ver quando o preço esticou demais.</p>
                     <div class="diferencial__infos" data-campo="diferenciais_infos_3">
-                        <span class="chip-info">Funciona na Safirion, no celular e no computador.</span>
+                        <span class="chip-info">Os indicadores funcionam na Safirion, no celular e no computador.</span>
                     </div>
                 </div>
             </article>
@@ -1020,7 +1100,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
         <div class="container">
             <div class="investimento__grade">
                 <div class="preco moldura" data-entrada="esquerda">
-                    <h2 class="preco__titulo" data-campo="oferta_titulo">Os 2 indicadores + as aulas</h2>
+                    <h2 class="preco__titulo" data-campo="oferta_titulo">Os 2 indicadores + as aulas + o robô SID PRO de bônus</h2>
                     <img class="preco__codigo" src="img/codigo-decorativo.svg" width="331" height="42" alt="" loading="lazy">
                     <img class="logo-imagem" src="img/logo-ed-trader.svg" width="341" height="42" alt="Ed Trader" loading="lazy" data-campo="logo_oferta">
                     <hr class="preco__separador">
@@ -1041,10 +1121,10 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 <section class="secao fechamento">
     <div class="container">
         <div class="fechamento__conteudo" data-entrada>
-            <h2 class="titulo fechamento__titulo" data-campo="fechamento_titulo">Comece pela entrada. <i class="grifo">A leitura vem depois.</i></h2>
-            <p class="texto" data-campo="fechamento_texto">O indicador mostra a seta. As aulas mostram como instalar e usar. O resto você aprende vendo a Ed operar ao vivo.</p>
+            <h2 class="titulo fechamento__titulo" data-campo="fechamento_titulo">Ligue o Sid. <i class="grifo">E entenda cada entrada que ele faz.</i></h2>
+            <p class="texto" data-campo="fechamento_texto">O Olho PRO mostra a seta. O Sid faz a entrada. As aulas mostram como instalar e usar os indicadores. O resto você aprende vendo a Ed operar ao vivo.</p>
             <div class="grupo-botoes">
-                <a class="botao botao--principal" href="#" data-checkout data-campo="botao_texto_4">Quero os 2 indicadores</a>
+                <a class="botao botao--principal" href="#" data-checkout data-campo="botao_texto_4">Quero os 2 indicadores + o Sid</a>
             </div>
         </div>
     </div>
@@ -1056,7 +1136,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 <footer class="rodape">
     <div class="rodape__painel">
         <div class="rodape__base">
-            <span data-campo="rodape_texto">© 2026 Lion Capital Invest. <strong>Alto risco. Pode haver perda. Não é promessa de ganho. +18.</strong> O indicador não garante acerto.</span>
+            <span data-campo="rodape_texto">© 2026 Lion Capital Invest. <strong>Alto risco. Pode haver perda. Não é promessa de ganho. +18.</strong> O indicador e o robô não garantem acerto.</span>
             <nav aria-label="Links legais" data-campo="rodape_links">
                 <a href="privacidade/">Política de Privacidade</a>
                 <a href="termos/">Termos de Uso</a>
